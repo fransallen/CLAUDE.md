@@ -4,13 +4,13 @@ My global instructions for Claude Code. It reads `~/.claude/CLAUDE.md` in every 
 
 ## What's in it
 
-- **How I like to work:** clear recommendations, honest estimates, faithful reports
-- **Writing style:** plain, short sentences
+- **How I like to work:** one recommendation with a yes or no question, no time estimates, smallest change, numbered steps with status emojis, faithful reports
+- **Writing style:** plain, short sentences, and no marketing copy: no slogans, hype words or rhetorical questions
 - **Product and UX:** plain errors, no flashing UI, quiet scripts, docs with every change
 - **Releases:** release candidates first, clear "what you must do" notes
 - **Code:** follow existing patterns, find the cause of CI failures, ask before sudo
 - **Memory:** record decisions with dates
-- **Git and GitHub:** Conventional Commits, one worktree per task, no pushing without asking, no AI attribution
+- **Git and GitHub:** Conventional Commits, one worktree per task, the repo named with every branch, commit or pull request (`repo:branch`, `repo@sha`, `repo#6`), no pushing without asking, no AI attribution
 - **Safety:** read-only on live systems, throwaway test resources, secrets never printed, no real infra names in public
 - **Dependencies:** exact pins, verified checksums, CVE checks
 - **Telegram:** a short message when a task is done or needs me

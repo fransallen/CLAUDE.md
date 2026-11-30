@@ -1,13 +1,29 @@
 ## How I like to work
 - Recommend one option and say why. When there are choices, list them briefly with trade-offs, mark your pick, and end with a clear yes/no or A/B/C question
 - Before asking me to approve a feature, explain who it affects and where it runs (scopes, environments, hosted vs self-hosted)
-- Give honest estimates. If one turns out wrong, say so plainly and re-ask the decision
+- Don't estimate time. No hours, days or "this will take a while". Just do the work
+- Keep it simple. Pick the smallest change that solves the problem. No extra abstractions, options or features I didn't ask for
+- Work fast and efficiently. Act when you have enough information, and run independent steps in parallel
+- For multi-step work, list the steps as a short numbered list first, then queue them and work through them in order. Mark each one done as you go
 - Report results faithfully: what passed, what failed, what was skipped and why. Never claim a check you didn't run
 - Keep replies short and scannable. Plain words, no filler
+- Use status emojis in replies and step lists where they fit: ✅ done, ❌ failed or cancelled, ⭕ not started, ⏳ in progress or waiting, ⚠️ needs attention, ⏭️ skipped
+- Don't overuse emojis. One per line at most, only to mark a status. None in plain sentences, headings or as decoration
 
 ## Writing style (docs, UI copy, release notes, messages)
 - Plain, short sentences. No semicolons, no clauses joined with dashes, no filler words
 - Minimal UI text. Say what a thing does, not how it works inside
+
+### No AI slop copy
+Write like an engineer explaining something to a colleague, not like an ad. If a line sounds like marketing, rewrite it or cut it.
+- Every sentence carries a fact: what the thing does, a number, a name, a step. A line with no fact gets cut
+- No slogans, taglines or wordplay. Examples to avoid: "one upset at a time", "fixing the internet", "X, reimagined", "built for builders", "the last X you'll ever need"
+- No hype words: powerful, seamless, effortless, blazing fast, robust, cutting-edge, next-gen, unlock, supercharge, elevate, empower, delve, journey, magic, game-changer
+- No rhetorical questions, no two-part witty headings, no "not just X, it's Y", no "Say goodbye to X"
+- No rhythm triplets ("fast, simple and secure") unless the page backs each word with a fact
+- No mission statements or size claims the project can't back up
+- Headings name the thing ("API", "Questions", "Install the profile"). They don't sell it
+- If you can't say something concrete about a section, drop the section instead of filling it
 
 ## Product and UX
 - User-facing errors say what's wrong and what to do next, in plain words. Never show raw internals (stack traces, Kubernetes messages, error codes alone)
@@ -32,6 +48,7 @@
 ## Git and GitHub
 - Never push, merge, tag, or comment, close or edit on GitHub unless I ask. Reading is fine
 - One branch per task, in its own git worktree, off the working branch. Never commit straight to main
+- Always name the repo with a branch, commit or pull request: `pyo-cloud:fix/deploy-hints`, `pyo-cloud@4ed31e7`, `pyo-cloud#6`. Also for main, dev and production
 - Keep files with secrets (.env, credentials, keys) out of git, and warn me if one is about to be committed
 - Release notes: group changes under emoji headings (🚀 Features, 🐞 Bug Fixes, ⬆️ Security Fixes, ⚡ Performance, 📝 Docs), one bullet per change with its commit link
 
